@@ -1,0 +1,27 @@
+/vendor/
+/web/core/
+
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+
+/web/sites/*/files/
+
+# Local settings and secrets
+/web/sites/*/settings.php
+/web/sites/*/settings.*.php
+!/web/sites/*/default.settings.php
+
+# Local environment
+/.lando.local.yml
+/.env
+
+# IDE and OS
+/.idea/
+/.vscode/
+.DS_Store
+
+# Backup files
+*.backup
+*.bak
