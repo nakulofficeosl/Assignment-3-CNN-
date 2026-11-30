@@ -1,0 +1,48 @@
+uuid: 38aaf04e-6761-437f-8ca2-40165dd92f61
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.hero_slide
+    - field.field.node.slideshow.field_headline
+    - field.field.node.slideshow.field_image
+    - node.type.slideshow
+  module:
+    - image
+    - layout_builder
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: node.slideshow.hero_slide
+targetEntityType: node
+bundle: slideshow
+mode: hero_slide
+content:
+  field_headline:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_image:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

@@ -1,0 +1,31 @@
+uuid: 67820af5-3b83-42d0-afdc-4465493d019d
+langcode: en
+status: true
+dependencies:
+  config:
+    - webform.webform.equiry_form
+  module:
+    - system
+    - webform
+  theme:
+    - olivero
+id: olivero_webform
+theme: olivero
+region: footer_bottom
+weight: -8
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Suscription -form'
+  label_display: visible
+  provider: webform
+  webform_id: equiry_form
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "\r\n"

@@ -1,0 +1,11 @@
+uuid: e57e3d1b-ebc1-4fca-a663-3fb15222dd9f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.club
+label: club
+description: "This display format is used for related articles\r\n"
+targetEntityType: node
+cache: true

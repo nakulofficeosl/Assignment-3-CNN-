@@ -1,0 +1,19 @@
+uuid: bac47ca8-d958-4132-8b6c-29b7e0679852
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_bio
+    - node.type.team_members
+id: node.team_members.field_bio
+field_name: field_bio
+entity_type: node
+bundle: team_members
+label: 'Bio '
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

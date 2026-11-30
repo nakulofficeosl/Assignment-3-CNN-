@@ -1,0 +1,11 @@
+uuid: c6e0f71f-d7a5-4a15-9da7-f4c062a70098
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.hero_slide
+label: 'Hero Slide'
+description: 'This format is build for hero slidebar'
+targetEntityType: node
+cache: true

@@ -1,0 +1,130 @@
+uuid: 0724d8f4-be71-4be8-b88e-c92361a28145
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.rss
+    - field.field.node.article.field_article_title
+    - field.field.node.article.field_body
+    - field.field.node.article.field_featured_image
+    - field.field.node.article.field_news_category
+    - field.field.node.article.field_news_tags
+    - field.field.node.article.field_published_data
+    - field.field.node.article.field_title
+    - field.field.node.article.field_video
+    - field.field.node.article.layout_builder__layout
+    - node.type.article
+  module:
+    - layout_builder
+    - layout_discovery
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          3b162ab9-542f-4557-bd89-8bcd20855383:
+            uuid: 3b162ab9-542f-4557-bd89-8bcd20855383
+            region: content
+            configuration:
+              id: 'field_block:node:article:field_published_data'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: datetime_default
+                label: above
+                settings:
+                  timezone_override: ''
+                  format_type: medium
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          6fcbbff4-31c6-4eb9-80a5-0e3c069c8495:
+            uuid: 6fcbbff4-31c6-4eb9-80a5-0e3c069c8495
+            region: content
+            configuration:
+              id: 'field_block:node:article:field_news_category'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          523976e1-ab91-4841-9a96-2e26aea2e939:
+            uuid: 523976e1-ab91-4841-9a96-2e26aea2e939
+            region: content
+            configuration:
+              id: 'field_block:node:article:field_news_tags'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: entity_reference_label
+                label: above
+                settings:
+                  link: true
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          d152e88d-35a7-4f98-8164-fb4bb405a72f:
+            uuid: d152e88d-35a7-4f98-8164-fb4bb405a72f
+            region: content
+            configuration:
+              id: 'field_block:node:article:field_featured_image'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: image
+                label: above
+                settings:
+                  image_link: ''
+                  image_style: ''
+                  image_loading:
+                    attribute: lazy
+                third_party_settings: {  }
+            weight: 3
+            additional: {  }
+          124dd4bc-2980-4031-8cc4-4e1b420b7dca:
+            uuid: 124dd4bc-2980-4031-8cc4-4e1b420b7dca
+            region: content
+            configuration:
+              id: 'field_block:node:article:field_body'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: text_default
+                label: above
+                settings: {  }
+                third_party_settings: {  }
+            weight: 4
+            additional: {  }
+        third_party_settings: {  }
+id: node.article.rss
+targetEntityType: node
+bundle: article
+mode: rss
+content: {  }
+hidden:
+  field_article_title: true
+  field_body: true
+  field_featured_image: true
+  field_news_category: true
+  field_news_tags: true
+  field_published_data: true
+  field_title: true
+  field_video: true
+  layout_builder__layout: true
+  links: true

@@ -1,0 +1,17 @@
+_core:
+  default_config_hash: JkatGyQH5-1sqy2NXLUZ3rqGFhCAqO9pqLflNusnKZo
+favicon:
+  mimetype: image/svg+xml
+  path: 'public://CNN_International_logo_0.svg'
+  use_default: false
+features:
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: true
+  node_user_picture: true
+logo:
+  path: 'public://CNN_International_logo.svg'
+  use_default: false
+mobile_menu_all_widths: 0
+site_branding_bg_color: white
+base_primary_color: '#28adfb'

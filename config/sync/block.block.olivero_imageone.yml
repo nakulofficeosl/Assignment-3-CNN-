@@ -1,0 +1,28 @@
+uuid: 36da87c2-020f-4e8b-b3bd-a7be0250b456
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:5e6c9e8c-5f24-4c8b-94c1-73c136e4618b'
+  module:
+    - block_content
+    - system
+  theme:
+    - olivero
+id: olivero_imageone
+theme: olivero
+region: content
+weight: -8
+provider: null
+plugin: 'block_content:5e6c9e8c-5f24-4c8b-94c1-73c136e4618b'
+settings:
+  id: 'block_content:5e6c9e8c-5f24-4c8b-94c1-73c136e4618b'
+  label: 'Image one'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

@@ -1,0 +1,8 @@
+uuid: 0c658c53-7e7d-47b6-9d05-30b368045ed4
+langcode: en
+status: true
+dependencies: {  }
+id: footer-links
+label: 'Footer Links'
+description: 'Here are some useful Links'
+locked: false

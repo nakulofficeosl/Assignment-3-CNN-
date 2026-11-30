@@ -1,0 +1,25 @@
+uuid: b5870190-9a17-427a-8ef1-cfdc00fb3cb4
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.footer-categories
+  module:
+    - system
+  theme:
+    - olivero
+id: olivero_footercategories
+theme: olivero
+region: footer_top
+weight: 0
+provider: null
+plugin: 'system_menu_block:footer-categories'
+settings:
+  id: 'system_menu_block:footer-categories'
+  label: 'Footer Categories'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: false
+visibility: {  }

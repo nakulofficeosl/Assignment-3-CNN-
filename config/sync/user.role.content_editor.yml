@@ -1,0 +1,97 @@
+uuid: e787c9fa-bb88-4e01-8347-162b1872824f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.basic
+    - core.entity_view_display.node.landing_page.default
+    - filter.format.full_html
+    - filter.format.restricted_html
+    - media.type.audio
+    - media.type.document
+    - media.type.image
+    - media.type.remote_video
+    - media.type.video
+    - node.type.article
+    - node.type.landing_page
+    - node.type.webform
+    - taxonomy.vocabulary.categories
+    - taxonomy.vocabulary.location
+    - taxonomy.vocabulary.tags
+  module:
+    - block_content
+    - file
+    - filter
+    - image
+    - layout_builder
+    - media
+    - navigation
+    - node
+    - path
+    - pathauto
+    - search
+    - system
+    - taxonomy
+    - webform_schema
+_core:
+  default_config_hash: og55Zu0F-q-X8zG0Ohrls49zws6IrmmosZS-30Es8vw
+id: content_editor
+label: 'Content editor'
+weight: 2
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access navigation'
+  - 'access taxonomy overview'
+  - 'access user profiles'
+  - 'access webform schema'
+  - 'administer filters'
+  - 'administer image styles'
+  - 'administer pathauto'
+  - 'administer search'
+  - 'administer themes'
+  - 'administer url aliases'
+  - 'change own username'
+  - 'configure all landing_page node layout overrides'
+  - 'create article content'
+  - 'create terms in categories'
+  - 'create terms in location'
+  - 'create terms in tags'
+  - 'create url aliases'
+  - 'create webform content'
+  - 'delete any article content'
+  - 'delete any webform content'
+  - 'delete article revisions'
+  - 'delete own article content'
+  - 'delete own files'
+  - 'delete own video media'
+  - 'delete own webform content'
+  - 'edit any article content'
+  - 'edit any audio media'
+  - 'edit any basic block content'
+  - 'edit any document media'
+  - 'edit any image media'
+  - 'edit any landing_page content'
+  - 'edit any remote_video media'
+  - 'edit any video media'
+  - 'edit own article content'
+  - 'edit own audio media'
+  - 'edit own document media'
+  - 'edit own image media'
+  - 'edit own landing_page content'
+  - 'edit own remote_video media'
+  - 'edit own video media'
+  - 'edit own webform content'
+  - 'notify of path changes'
+  - 'revert all revisions'
+  - 'use text format full_html'
+  - 'use text format restricted_html'
+  - 'view all revisions'
+  - 'view any audio media revisions'
+  - 'view any document media revisions'
+  - 'view article revisions'
+  - 'view landing_page revisions'
+  - 'view own unpublished content'
+  - 'view the administration theme'
+  - 'view webform revisions'

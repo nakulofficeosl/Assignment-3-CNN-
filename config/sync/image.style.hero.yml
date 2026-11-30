@@ -1,0 +1,14 @@
+uuid: 2f152a1c-cc7f-4d80-803c-c4ac22534355
+langcode: en
+status: true
+dependencies: {  }
+name: hero
+label: hero
+effects:
+  cebba583-3bd1-4011-a55f-b13b6c1bdefa:
+    uuid: cebba583-3bd1-4011-a55f-b13b6c1bdefa
+    id: image_resize
+    weight: 1
+    data:
+      width: 800
+      height: 450

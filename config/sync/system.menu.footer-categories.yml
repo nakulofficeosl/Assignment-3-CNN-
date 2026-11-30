@@ -1,0 +1,8 @@
+uuid: 8d698a51-6a22-401e-8ac3-d554da2fd919
+langcode: en
+status: true
+dependencies: {  }
+id: footer-categories
+label: 'Footer Categories'
+description: ''
+locked: false

@@ -1,0 +1,23 @@
+uuid: 529f7e6d-90ab-4d69-ba76-ee763b9e049b
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:91980090-24f4-4fa8-9a70-9836ceba894a'
+  module:
+    - block_content
+  theme:
+    - olivero
+id: olivero_copyrightblock
+theme: olivero
+region: footer_bottom
+weight: -10
+provider: null
+plugin: 'block_content:91980090-24f4-4fa8-9a70-9836ceba894a'
+settings:
+  id: 'block_content:91980090-24f4-4fa8-9a70-9836ceba894a'
+  label: 'Copyright Block '
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }

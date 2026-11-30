@@ -1,0 +1,11 @@
+uuid: fc1b8c34-0617-4262-8e1b-701909323930
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.card
+label: card
+description: null
+targetEntityType: node
+cache: true

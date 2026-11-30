@@ -1,0 +1,13 @@
+uuid: 1743c15d-f659-4012-ad37-2a9c48157634
+langcode: en
+status: false
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: QJ2aZ1xfVf59aq6Pz5X7fyUOa2HxuCoTwQ_RQjoulAU
+id: node.full
+label: 'Full content'
+description: null
+targetEntityType: node
+cache: true

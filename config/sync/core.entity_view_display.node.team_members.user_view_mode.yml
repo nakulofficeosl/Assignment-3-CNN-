@@ -1,0 +1,107 @@
+uuid: 8fa4ad4b-b044-4695-8d10-6823078c1e04
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.user_view_mode
+    - field.field.node.team_members.field_bio
+    - field.field.node.team_members.field_name
+    - field.field.node.team_members.field_pic
+    - field.field.node.team_members.field_role
+    - node.type.team_members
+  module:
+    - layout_builder
+    - layout_discovery
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          02e3978c-8a62-465d-96bf-ec7069247ce2:
+            uuid: 02e3978c-8a62-465d-96bf-ec7069247ce2
+            region: content
+            configuration:
+              id: 'field_block:node:team_members:field_pic'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: image
+                label: above
+                settings:
+                  image_link: ''
+                  image_style: ''
+                  image_loading:
+                    attribute: lazy
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+          b66f4ab5-b07d-4e34-a4d6-4d3253e4b5d0:
+            uuid: b66f4ab5-b07d-4e34-a4d6-4d3253e4b5d0
+            region: content
+            configuration:
+              id: 'field_block:node:team_members:field_name'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: string
+                label: above
+                settings:
+                  link_to_entity: false
+                  link_rel: canonical
+                third_party_settings: {  }
+            weight: 1
+            additional: {  }
+          17a2f614-f25b-4ae2-8e38-76b5c3611292:
+            uuid: 17a2f614-f25b-4ae2-8e38-76b5c3611292
+            region: content
+            configuration:
+              id: 'field_block:node:team_members:field_role'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: string
+                label: above
+                settings:
+                  link_to_entity: false
+                  link_rel: canonical
+                third_party_settings: {  }
+            weight: 2
+            additional: {  }
+          60f1a800-916d-40de-9742-14d54d10e51f:
+            uuid: 60f1a800-916d-40de-9742-14d54d10e51f
+            region: content
+            configuration:
+              id: 'field_block:node:team_members:field_bio'
+              label_display: '0'
+              context_mapping:
+                entity: layout_builder.entity
+              formatter:
+                type: string
+                label: above
+                settings:
+                  link_to_entity: false
+                  link_rel: canonical
+                third_party_settings: {  }
+            weight: 3
+            additional: {  }
+        third_party_settings: {  }
+id: node.team_members.user_view_mode
+targetEntityType: node
+bundle: team_members
+mode: user_view_mode
+content: {  }
+hidden:
+  field_bio: true
+  field_name: true
+  field_pic: true
+  field_role: true
+  links: true

@@ -1,0 +1,11 @@
+uuid: fb0d790a-2dfc-4592-919d-aba696b20379
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.user_view_mode
+label: user_view_mode
+description: null
+targetEntityType: node
+cache: true

@@ -1,0 +1,23 @@
+uuid: 7c199ecb-2883-4fa3-95fd-d7a4c5e3077f
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:3b57b39d-f0c6-4257-b5e2-1bf389f0ba9e'
+  module:
+    - block_content
+  theme:
+    - olivero
+id: olivero_cnnclone
+theme: olivero
+region: footer_top
+weight: 0
+provider: null
+plugin: 'block_content:3b57b39d-f0c6-4257-b5e2-1bf389f0ba9e'
+settings:
+  id: 'block_content:3b57b39d-f0c6-4257-b5e2-1bf389f0ba9e'
+  label: 'CNN Clone'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,28 @@
+uuid: a56c8526-8f56-4978-9ad2-dcf6e233ff39
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:02aea7ed-ae3d-41ac-b83c-15020850d0c7'
+  module:
+    - block_content
+    - system
+  theme:
+    - olivero
+id: olivero_sociallinksarehere
+theme: olivero
+region: social
+weight: -10
+provider: null
+plugin: 'block_content:02aea7ed-ae3d-41ac-b83c-15020850d0c7'
+settings:
+  id: 'block_content:02aea7ed-ae3d-41ac-b83c-15020850d0c7'
+  label: 'Follow us'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

@@ -1,0 +1,49 @@
+uuid: 9da37d43-971a-4bd5-b5cd-aa14d2a782ef
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.basic
+    - filter.format.full_html
+    - filter.format.restricted_html
+    - media.type.audio
+    - media.type.document
+    - media.type.image
+    - media.type.remote_video
+    - media.type.video
+    - node.type.article
+  module:
+    - block_content
+    - filter
+    - media
+    - navigation
+    - node
+id: author
+label: Author
+weight: 4
+is_admin: false
+permissions:
+  - 'access content overview'
+  - 'access navigation'
+  - 'access user profiles'
+  - 'administer filters'
+  - 'change own username'
+  - 'create article content'
+  - 'create audio media'
+  - 'create basic block content'
+  - 'create document media'
+  - 'create image media'
+  - 'create remote_video media'
+  - 'delete own article content'
+  - 'delete own video media'
+  - 'edit any basic block content'
+  - 'edit own article content'
+  - 'edit own audio media'
+  - 'edit own document media'
+  - 'edit own image media'
+  - 'edit own remote_video media'
+  - 'edit own video media'
+  - 'use text format full_html'
+  - 'use text format restricted_html'
+  - 'view any audio media revisions'
+  - 'view own unpublished content'

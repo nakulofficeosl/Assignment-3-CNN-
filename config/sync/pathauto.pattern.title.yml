@@ -1,0 +1,23 @@
+uuid: 98495e4d-b597-4daf-9e1d-e6540b531e84
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.team_members
+  module:
+    - node
+id: title
+label: title
+type: 'canonical_entities:node'
+pattern: '/team/[node:title]'
+selection_criteria:
+  03675d77-c6b8-4185-959f-ea1600ad95af:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      team_members: team_members
+selection_logic: and
+weight: -5
+relationships: {  }

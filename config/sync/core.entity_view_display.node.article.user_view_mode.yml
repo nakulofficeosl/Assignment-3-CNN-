@@ -1,0 +1,78 @@
+uuid: 2e3bac02-be40-44a0-95f3-00cd91ce9934
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.user_view_mode
+    - field.field.node.article.field_article_title
+    - field.field.node.article.field_body
+    - field.field.node.article.field_featured_image
+    - field.field.node.article.field_news_category
+    - field.field.node.article.field_news_tags
+    - field.field.node.article.field_published_data
+    - field.field.node.article.field_title
+    - field.field.node.article.field_video
+    - field.field.node.article.layout_builder__layout
+    - node.type.article
+  module:
+    - datetime
+    - file
+    - layout_builder
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: false
+    allow_custom: false
+id: node.article.user_view_mode
+targetEntityType: node
+bundle: article
+mode: user_view_mode
+content:
+  field_article_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 5
+    region: second
+  field_news_category:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_news_tags:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_published_data:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_video:
+    type: file_default
+    label: above
+    settings:
+      use_description_as_link_text: true
+    third_party_settings: {  }
+    weight: 4
+    region: second
+hidden:
+  field_body: true
+  field_featured_image: true
+  field_title: true
+  layout_builder__layout: true
+  links: true

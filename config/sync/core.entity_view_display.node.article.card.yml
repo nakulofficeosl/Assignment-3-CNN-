@@ -1,0 +1,96 @@
+uuid: 95e381a1-e42b-412a-9ca1-217f1bfeb649
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.card
+    - field.field.node.article.field_article_title
+    - field.field.node.article.field_body
+    - field.field.node.article.field_featured_image
+    - field.field.node.article.field_news_category
+    - field.field.node.article.field_news_tags
+    - field.field.node.article.field_published_data
+    - field.field.node.article.field_title
+    - field.field.node.article.field_video
+    - field.field.node.article.layout_builder__layout
+    - node.type.article
+  module:
+    - layout_builder
+    - layout_discovery
+    - user
+third_party_settings:
+  layout_builder:
+    enabled: true
+    allow_custom: false
+    sections:
+      -
+        layout_id: layout_onecol
+        layout_settings:
+          label: ''
+        components:
+          6d9f5901-791c-4dd8-b437-bdcff7cd67ed:
+            uuid: 6d9f5901-791c-4dd8-b437-bdcff7cd67ed
+            region: content
+            configuration:
+              id: 'field_block:node:article:field_featured_image'
+              label: 'Featured Image'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: image
+                label: hidden
+                settings:
+                  image_link: ''
+                  image_style: medium
+                  image_loading:
+                    attribute: lazy
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+      -
+        layout_id: layout_twocol_section
+        layout_settings:
+          label: info
+          context_mapping: {  }
+          column_widths: 50-50
+        components:
+          9947b704-2c9f-477d-952c-6f05a75112dc:
+            uuid: 9947b704-2c9f-477d-952c-6f05a75112dc
+            region: first
+            configuration:
+              id: 'field_block:node:article:field_news_tags'
+              label: 'news tags'
+              label_display: '0'
+              provider: layout_builder
+              context_mapping:
+                entity: layout_builder.entity
+                view_mode: view_mode
+              formatter:
+                type: entity_reference_label
+                label: hidden
+                settings:
+                  link: false
+                third_party_settings: {  }
+            weight: 0
+            additional: {  }
+        third_party_settings: {  }
+id: node.article.card
+targetEntityType: node
+bundle: article
+mode: card
+content: {  }
+hidden:
+  field_article_title: true
+  field_body: true
+  field_featured_image: true
+  field_news_category: true
+  field_news_tags: true
+  field_published_data: true
+  field_title: true
+  field_video: true
+  layout_builder__layout: true
+  links: true

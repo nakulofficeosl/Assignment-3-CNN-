@@ -1,0 +1,11 @@
+uuid: 09feadeb-5633-424c-a88e-e02a205e3881
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.title
+label: Title
+description: 'This display format is used for most popular articles'
+targetEntityType: node
+cache: true

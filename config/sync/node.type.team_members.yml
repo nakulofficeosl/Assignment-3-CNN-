@@ -1,0 +1,17 @@
+uuid: dbf45bea-d351-4765-bf63-55dd5b7b5c94
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Team members'
+type: team_members
+description: "This content type is template for each member with in a team\r\n"
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

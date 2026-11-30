@@ -1,0 +1,11 @@
+uuid: 7fa044e9-0e9a-45b8-ac5b-2235d3454199
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.sports_landing_page_display
+label: Sports-landing-page-display
+description: null
+targetEntityType: node
+cache: true
