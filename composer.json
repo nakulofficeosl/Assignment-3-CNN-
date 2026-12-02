@@ -24,6 +24,7 @@
         "drupal/entity_phone_field": "^1.0",
         "drupal/pathauto": "^1.15",
         "drupal/views_slideshow": "^5.0",
+        "drupal/views_taxonomy_term_name_depth": "^7.3",
         "drupal/webform": "^6.3",
         "drush/drush": "^13.8"
     },
