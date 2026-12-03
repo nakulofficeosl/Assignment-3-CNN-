@@ -1,3 +1,5 @@
+
+
 /vendor/
 /web/core/
 
@@ -24,4 +26,7 @@
 
 # Backup files
 *.backup
+*.save
+database-backup*.sql
 *.bak
+
